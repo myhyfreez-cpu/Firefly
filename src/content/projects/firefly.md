@@ -1,10 +1,10 @@
 ---
-title: "Firefly 主题模版"
+title: "Firefly 二改主题模版"
 slug: firefly
-published: 2025-10-01
+published: 2026-05-12
 order: 100
-description: "一款清新美观且现代化个人博客主题模板，专为技术爱好者和内容创作者设计。该主题融合了现代 Web 技术栈，提供了丰富的功能模块和高度可定制的界面，让您能够轻松打造出专业且美观的个人博客网站。"
-image: "images/firefly.avif"
+description: "本项目由Topzx是基于 Firefly 进行的改动版本。本项目只是作为自己的blog使用，建议去原项目看看。"
+image: "https://tu.223333333.xyz/file/2026-10-images/1792311913448_2026-10-18_-1.avif"
 status: "published"
 tags:
   - Astro
@@ -14,11 +14,13 @@ tags:
 link:
   - label: "GitHub"
     icon: "fa7-brands:github"
-    value: "https://github.com/CuteLeaf/Firefly"
-  - label: "文档"
+    value: "https://github.com/myhyfreez-cpu/Firefly"
+  - label: "原项目官方文档"
     icon: "material-symbols:menu-book"
     value: "https://docs-firefly.cuteleaf.cn"
 ---
+此项目主要是对 Firefly 主题模版进行二改，添加了一些功能和优化，主要为个人使用，建议去用原项目部署。
+以下为原项目介绍：
 
 ## 功能特性
 
@@ -48,46 +50,11 @@ link:
 - [x] **壁纸模式切换** - 横幅壁纸、全屏壁纸、全屏透明壁纸、纯色背景
 - [x] **主题色自定义** - 360° 色相调节
 
-如果你有好用的功能和优化，请提交 [Pull Request](https://github.com/CuteLeaf/Firefly/pulls)
-
-## 快速开始
 
 ### 环境要求
 
 - Node.js ≥ 22
 - pnpm ≥ 11
-
-### 本地开发部署
-
-1. **克隆仓库：**
-   ```bash
-   git clone https://github.com/Cuteleaf/Firefly.git
-   cd Firefly
-   ```
-   
-   **先 [Fork](https://github.com/CuteLeaf/Firefly/fork) 到自己仓库再克隆（推荐），记得先点 Star 再 Fork 哦！**
-
-   ```bash
-   git clone https://github.com/you-github-name/Firefly.git
-   cd Firefly
-   ```
-3. **安装依赖：**
-   ```bash
-   # 如果没有安装 pnpm，先安装
-   npm install -g pnpm
-   
-   # 安装项目依赖
-   pnpm install
-   ```
-
-4. **配置博客：**
-   - 编辑 `src/config/` 目录下的配置文件自定义博客设置
-
-5. **启动开发服务器：**
-   ```bash
-   pnpm dev
-   ```
-   博客将在 `http://localhost:4321` 可用
 
 ### 平台托管部署
 - **参考[官方指南](https://docs.astro.build/zh-cn/guides/deploy/)将博客部署至 Vercel, Netlify, Cloudflare Pages, EdgeOne Pages 等。**

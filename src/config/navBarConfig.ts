@@ -50,6 +50,14 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		],
 	});
 
+		// Agent Ops 调度大屏（顶级链接，无需子菜单）
+	links.push({
+		name: "AI调度大屏",
+		url: "https://agent.223333333.xyz/",
+		external: true,
+		icon: "material-symbols:smart-toy",
+	});
+
 	// 我的及其子菜单
 	links.push({
 		name: "我的",
@@ -126,12 +134,6 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				url: "https://waline.223333333.xyz/",
 				external: true,
 				icon: "material-symbols:comment",
-			},
-			{
-				name: "Agent Ops 调度大屏",
-				url: "https://agent.223333333.xyz/",
-				external: true,
-				icon: "material-symbols:smart-toy",
 			},
 		],
 	});
