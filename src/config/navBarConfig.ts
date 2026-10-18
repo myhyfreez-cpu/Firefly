@@ -22,6 +22,14 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 	if (siteConfig.pages.friends) {
 		links.push(LinkPreset.Friends);
 	}
+	
+	// Agent Ops 调度大屏，导航到外部链接
+	links.push({
+    name: "Agent Ops 调度大屏",
+    url: "https://agent.223333333.xyz/",
+    external: true,        // 外链必须加这个
+    icon: "material-symbols:smart-toy" // 可选，Iconify 图标名
+});
 
 	// 根据配置决定是否添加留言板，在siteConfig关闭pages.guestbook时导航栏不显示留言板
 	if (siteConfig.pages.guestbook) {
