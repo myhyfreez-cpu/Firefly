@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "東京ノードから発信中",
 
 	// 站点 URL
-	site_url: "https://223333333.xyz",
+	site_url: "https://blog.223333333.xyz",
 
 	// 站点描述
 	description: "Topzx の 博客：从这里开始记录技术与生活。",
